@@ -1,0 +1,5 @@
+this line has foo in it
+so does this foolish line; do you see where?
+even this line, which has barfood in it, will be printed.
+this line has Foo, so it is not printed
+nothing here
